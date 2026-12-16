@@ -4,6 +4,12 @@ List of no longer wanted packages to be replaced via Composer.
 
 ---
 
+Use `"vardot/varbase-replaces": "9.3.x-dev"`
+> with **Varbase `9.3.x`** and **Drupal 12** only (no release yet).
+> Drupal 11 sites stay on `9.2.x` until they reach Drupal 12.
+
+---
+
 Use `"vardot/varbase-replaces": "~10.1.0"` 
 > with **Varbase `~10.1.0`** and **Drupal `~11`**
 
